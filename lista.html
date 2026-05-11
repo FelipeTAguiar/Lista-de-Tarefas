@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="lista.css">
+  <script src="lista.js" defer></script>
+</head>
+<body>
+
+  <main class="container">
+
+    <header class="cabecalho">
+      <h1>Lista de Tarefas</h1>
+      <div class="linha-titulo"></div>
+    </header>
+
+    <section class="card">
+
+      <div class="filtros">
+        <div>
+          <label class="texto-filtro">Filtro</label>
+          <input type="date" class="data-input">
+        </div>
+
+        <input id="campo-text-usuario" class="campo-text-usuario" type="text" placeholder="Digite sua nova tarefa...">
+
+        <div>
+          <label class="texto-ativo">Ativo:</label>
+          <select id="filtro-status">
+            <option>Sim</option>
+            <option>Não</option>
+            <option>Todos</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="painel-de-tarefas">
+        <ul id="lista-tarefas"></ul>
+         <button id="botao-concluidos" class="botao-concluidos">
+            Concluídos
+         </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
